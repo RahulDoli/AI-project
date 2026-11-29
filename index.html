@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Market Desk</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body><main class="shell">
+<header><a class="brand" href="#"><b>M</b> market<span>desk</span></a><button id="refresh" class="quiet">↻ Refresh</button></header>
+<section class="hero"><small>YOUR PERSONAL WATCHLIST</small><h1>Keep an eye on the market.</h1><p>A clear view of the companies you care about.</p></section>
+<section class="search"><label class="sr-only" for="query">Search a company or ticker</label><input id="query" placeholder="Search a company or ticker (e.g. Microsoft or MSFT)" autocomplete="off"><button id="add">＋ Add stock</button><div id="results" class="results" hidden></div></section>
+<section class="heading"><div><h2>Your watchlist <span id="count">3</span></h2><p>Prices and market details at a glance</p></div><small id="updated">Loading quotes…</small></section>
+<section id="grid" class="grid" aria-live="polite"></section>
+<footer>Market Desk · For informational purposes only <span>Quote data by Yahoo Finance</span></footer>
+</main><div id="toast" class="toast"></div></body></html>
